@@ -5,6 +5,8 @@ A fast, focused mind mapping tool for capturing strategy, story arcs, and produc
 ![License](https://img.shields.io/badge/license-personal%20use-blue)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey)
 
+![A branching map open in Intentio Mind Map](docs/screenshots/map.png)
+
 ## Download
 
 Grab the latest installer for your platform from the [Releases](https://github.com/intentio-software/int-mind-map/releases/latest) page.
