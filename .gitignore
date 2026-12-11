@@ -46,3 +46,9 @@ Thumbs.db
 
 # Tauri
 src-tauri/target/
+
+# Never commit knowledge vault content. A vault was committed here by accident
+# once; these are the folder names it arrives under.
+/Intentio/
+/kwikCHAT/
+.obsidian/
